@@ -1,6 +1,8 @@
 ![Joseph Magly · Founder of Integro Labs · AI research and systems engineering](assets/kimi-fingerprint.png)
 
-I’m Joe Magly, founder of [Integro Labs](https://integrolabs.io) and a founding engineer at [SnowCrash Labs](https://www.snowcrashlabs.com/). At Integro I help teams test models and run agents on their own infrastructure. At SnowCrash I work on model routing and the records that let teams look back at why a request went to a particular model.
+I’m Joe Magly, founder of [Integro Labs](https://integrolabs.io), founding engineer at [SnowCrash Labs](https://www.snowcrashlabs.com/), and **Operator and Research Engineer with [BT6](https://bt6.gg/)**, an independent frontier AI red team.
+
+At Integro I help teams test models and run agents on their own infrastructure. At SnowCrash I work on model routing and the records that let teams look back at why a request went to a particular model.
 
 I’ve built automation for about 150 peer-to-peer nodes across six data centers and designed safety systems for warehouse robots. One idea from robotics still shapes my work. The software planning a robot’s route could ask it to move, and an independent monitor could stop it.
 

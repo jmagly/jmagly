@@ -22,7 +22,6 @@ When we gave an agent permission to publish for AIWG, I wanted to be able to sto
 
 ## Recent work
 
-- **Dec 18, 2026** · [I compared our writing scores with drafts I’d rejected.](https://aiwg.io/blog/2026-12-writing-score-beside-rejected-drafts/) One essay scored 93/A and still had very little to say.
 - **Dec 14, 2026** · Pliny and I co-authored [Obliteratus Kimi K3.1 Pro](https://venice.ai/lp/obliteratus-kimi-k3-1-pro), a model with 2.8 trillion parameters now in production on Venice. I’m credited as [manitcor](https://huggingface.co/OBLITERATUS/Kimi-K3.1-Pro-OBLITERATED/blob/main/RELEASE_RECORD.md).
 - **Dec 14, 2026** · [AIWG can now preview permission changes](https://github.com/jmagly/aiwg/releases/tag/v2026.12.6) for an older project before you grant an agent any new access.
 - **Nov 16, 2026** · We changed how [Fortémi searches notes and attachments](https://github.com/Fortemi/fortemi/releases/tag/v2026.11.1). One production search that took 42 seconds now returns in milliseconds.

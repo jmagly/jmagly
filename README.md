@@ -1,8 +1,10 @@
 ![Joseph Magly · Founder of Integro Labs · AI research and systems engineering](assets/kimi-fingerprint.png)
 
-I’m Joe Magly, founder of [Integro Labs](https://integrolabs.io), where I help teams test AI models and run agents on their own infrastructure. I’ve designed safety systems for warehouse robots and built tools to manage about 150 peer-to-peer nodes across six data centers.
+I’m Joe Magly, founder of [Integro Labs](https://integrolabs.io) and a founding engineer at [SnowCrash Labs](https://www.snowcrashlabs.com/). At Integro I help teams test models and run agents on their own infrastructure. At SnowCrash I work on model routing and the records that let teams look back at why a request went to a particular model.
 
-One lesson from robotics still shapes how I build AI agents. The software that planned a robot’s route could ask it to move, and an independent monitor could stop it. When we gave an agent permission to publish for AIWG, I wanted a way to stop a scheduled post even if I couldn’t reach the machine. [A label on the tracking issue does that.](https://aiwg.io/blog/2026-11-a-kill-switch-for-agents/)
+I’ve built automation for about 150 peer-to-peer nodes across six data centers and designed safety systems for warehouse robots. One idea from robotics still shapes my work. The software planning a robot’s route could ask it to move, and an independent monitor could stop it.
+
+When we gave an agent permission to publish for AIWG, I wanted to be able to stop a scheduled post even if I couldn’t reach the machine. [Adding a label to the tracking issue pauses publishing.](https://aiwg.io/blog/2026-11-a-kill-switch-for-agents/)
 
 ## Projects you can try
 

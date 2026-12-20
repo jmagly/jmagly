@@ -1,10 +1,10 @@
 ![Joseph Magly · Founder of Integro Labs · AI research and systems engineering](assets/kimi-fingerprint.png)
 
-I’m Joe Magly, founder of [**Integro Labs**](https://integrolabs.io). We help teams test AI models on their own workloads and run agents on infrastructure they control.
+A customer asks why your AI assistant denied their request last month. Since then, you’ve changed the model and updated the policy.
 
-I’ve built automation for about 150 peer-to-peer nodes across six data centers and designed safety systems for warehouse robots. One idea from robotics still shapes my work. The software planning a robot’s route could ask it to move, and an independent monitor could stop it.
+Running the question again tells you what the assistant would say today. To explain the original decision, your team needs to know which policy applied then, what information was available and who had authority to make the call.
 
-When we gave an agent permission to publish for AIWG, I wanted to be able to stop a scheduled post even if I couldn’t reach the machine. [Adding a label to the tracking issue pauses publishing.](https://aiwg.io/blog/2026-11-a-kill-switch-for-agents/)
+At **Integro Labs**, we help you decide what evidence to retain and build a review process around it. [Which decisions do you need to be able to explain later?](https://integrolabs.io/inquire/security)
 
 ## Projects you can try
 

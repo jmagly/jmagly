@@ -31,24 +31,3 @@ At **Integro Labs**, we help you decide what evidence to retain and build a revi
 If your agent passes its tests and still gets stuck in production, bring one example. I’d like to see what you asked it to do, what it did, and how you knew it was wrong.
 
 **[Book 30 minutes](https://cal.com/jmintegro/30min)** · [Email me](mailto:joe@magly.net) · [LinkedIn](https://www.linkedin.com/in/josephmagly) · [magly.net](https://magly.net)
-
----
-
-<details>
-<summary><strong>Inside the banner</strong> · 96 files, 3,072 tiles</summary>
-
-The ring comes from the 96 weight files of [Obliteratus Kimi K3.1 Pro](https://huggingface.co/OBLITERATUS/Kimi-K3.1-Pro-OBLITERATED). Together they take up 1.56 TB on disk. You can draw the whole ring with just the [25 KB manifest](https://huggingface.co/OBLITERATUS/Kimi-K3.1-Pro-OBLITERATED/blob/main/UPLOAD-MANIFEST.json).
-
-<p align="center">
-  <img src="assets/ring.svg" width="440" alt="Complete ring with 96 spokes, one for each weight file. Each spoke contains 32 colored checksum bytes.">
-</p>
-
-Start at twelve o’clock and read clockwise, one file per spoke. Each tile represents one byte of that file’s SHA-256 checksum, starting at the inner edge. Larger byte values produce brighter tiles.
-
-[See the source](fingerprint.mjs) or run this from a checkout of [the profile repo](https://github.com/jmagly/jmagly) with Node.js 18 or newer.
-
-```sh
-node fingerprint.mjs > kimi.svg
-```
-
-</details>
